@@ -106,7 +106,7 @@ export const miskatonicUniversity: MultiverseUniversity = {
 			"Invest in good coffee. You'll need it for all-nighters studying forbidden texts.",
 		],
 	},
-	storeLink: "https://store.cartooncampus.ca/miskatonic",
+	storeLink: "https://store.cartooncampus.ca/collections/lovecraft",
 };
 
 // Foundation Series Universities - to be added
@@ -179,7 +179,7 @@ export const streelingUniversity: MultiverseUniversity = {
 			"Never mention a Foundation in conversation. That's just asking for trouble.",
 		],
 	},
-	storeLink: "https://store.cartooncampus.ca/streeling",
+	storeLink: "https://store.cartooncampus.ca/collections/trantor",
 };
 
 // University of Trantor
@@ -251,7 +251,7 @@ export const trantorUniversity: MultiverseUniversity = {
 			"Trantor's closed ecosystem means weather is always stable. Pack accordingly.",
 		],
 	},
-	storeLink: "https://store.cartooncampus.ca/trantor",
+	storeLink: "https://store.cartooncampus.ca/collections/trantor",
 };
 
 // Dune - Arrakis University
@@ -326,7 +326,7 @@ export const arrakisUniversity: MultiverseUniversity = {
 			"Never waste water. Ever. The culture takes this seriously.",
 		],
 	},
-	storeLink: "https://store.cartooncampus.ca/arrakis",
+	storeLink: "https://store.cartooncampus.ca/collections/dune",
 };
 
 // Avatar - Ba Sing Se University
@@ -400,5 +400,5 @@ export const baSingSeUniversity: MultiverseUniversity = {
 			"Learn to appreciate the architecture. It's a masterpiece of engineering.",
 		],
 	},
-	storeLink: "https://store.cartooncampus.ca/ba-sing-se",
+	storeLink: "https://store.cartooncampus.ca/collections/avatar",
 };

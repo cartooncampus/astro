@@ -31,7 +31,7 @@ export const multiverseLocations: MultiverseLocation[] = [
 		description:
 			'At the heart of the Galactic Empire, Trantor is a planet-wide city where knowledge, bureaucracy, and political ambition meet. Its universities prepare scholars to navigate the mathematics, history, and intrigue of a civilization spanning millions of worlds.',
 		topics: ['Psychohistory', 'Imperial politics', 'Galactic science'],
-		storeLink: 'https://store.cartooncampus.ca/foundation',
+		storeLink: 'https://store.cartooncampus.ca/collections/trantor',
 		universities: [streelingUniversity, trantorUniversity],
 	},
 	{
@@ -44,7 +44,7 @@ export const multiverseLocations: MultiverseLocation[] = [
 		description:
 			'Arrakis is the desert planet whose spice controls travel, wealth, and power across the known universe. In Arrakeen, learning is inseparable from water discipline, ecology, and the politics of survival.',
 		topics: ['Desert ecology', 'Spice economics', 'Water conservation'],
-		storeLink: 'https://store.cartooncampus.ca/dune',
+		storeLink: 'https://store.cartooncampus.ca/collections/dune',
 		universities: [arrakisUniversity],
 	},
 	{
@@ -57,7 +57,7 @@ export const multiverseLocations: MultiverseLocation[] = [
 		description:
 			'Arkham, Massachusetts is a mist-shrouded New England city with an unsettling appetite for secrets. Its academic life rewards the curious, though local archives and river fog occasionally demand a steadier constitution.',
 		topics: ['Forbidden archives', 'Occult history', 'Cosmic mysteries'],
-		storeLink: 'https://store.cartooncampus.ca/miskatonic',
+		storeLink: 'https://store.cartooncampus.ca/collections/lovecraft',
 		universities: [miskatonicUniversity],
 	},
 	{
@@ -70,7 +70,7 @@ export const multiverseLocations: MultiverseLocation[] = [
 		description:
 			'Behind the walls of Ba Sing Se, the Earth Kingdom’s largest city balances old traditions with a busy civic life. Its scholars and benders study history, infrastructure, philosophy, and the patient strength of earth.',
 		topics: ['Earthbending', 'Earth Kingdom history', 'Civic engineering'],
-		storeLink: 'https://store.cartooncampus.ca/avatar',
+		storeLink: 'https://store.cartooncampus.ca/collections/avatar',
 		universities: [baSingSeUniversity],
 	},
 ];
