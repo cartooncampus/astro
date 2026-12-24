@@ -1,6 +1,8 @@
 ---
 import type { MultiverseLocation } from '../data/multiverseLocations';
 import ArkhamGuide from './ArkhamGuide.astro';
+import ArrakisGuide from './ArrakisGuide.astro';
+import BaSingSeGuide from './BaSingSeGuide.astro';
 import TrantorGuide from './TrantorGuide.astro';
 
 interface Props {
@@ -20,6 +22,8 @@ const locationPath = `/multiverse/${location.universeSlug}/${location.slug}`;
 		<p class="description">{location.description}</p>
 		{location.universeSlug === 'foundation' && location.slug === 'trantor' && <TrantorGuide />}
 		{location.universeSlug === 'lovecraft' && location.slug === 'arkham' && <ArkhamGuide />}
+		{location.universeSlug === 'avatar' && location.slug === 'ba-sing-se' && <BaSingSeGuide />}
+		{location.universeSlug === 'dune' && location.slug === 'arrakis' && <ArrakisGuide />}
 	</section>
 
 	<section class="topics" aria-labelledby="topics-title">
