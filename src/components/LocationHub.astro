@@ -1,21 +1,23 @@
 ---
-import type { FictionalLocation } from '../data/fictionalLocations';
+import type { MultiverseLocation } from '../data/multiverseLocations';
+import TrantorGuide from './TrantorGuide.astro';
 
 interface Props {
-	location: FictionalLocation;
+	location: MultiverseLocation;
 }
 
 const { location } = Astro.props;
-const locationPath = `/fictional-worlds/${location.universeSlug}/${location.slug}`;
+const locationPath = `/multiverse/${location.universeSlug}/${location.slug}`;
 ---
 
 <main class={`location-hub ${location.theme}`}>
-	<a class="back-link" href="/fictional-worlds/">← Back to Fictional Worlds</a>
+	<a class="back-link" href="/multiverse/">← Back to Multiverse</a>
 	<section class="hero">
 		<p class="eyebrow">{location.type} guide</p>
 		<div class="icon" aria-hidden="true">{location.icon}</div>
 		<h1>{location.name}</h1>
-		<p>{location.description}</p>
+		<p class="description">{location.description}</p>
+		{location.universeSlug === 'foundation' && location.slug === 'trantor' && <TrantorGuide />}
 	</section>
 
 	<section class="topics" aria-labelledby="topics-title">
@@ -61,7 +63,7 @@ const locationPath = `/fictional-worlds/${location.universeSlug}/${location.slug
 	.eyebrow { color: var(--primary); font-size: 0.8rem; font-weight: 700; letter-spacing: 0.1em; margin: 0 0 0.5rem; text-transform: uppercase; }
 	.icon { font-size: 3.5rem; }
 	.hero h1 { color: rgb(var(--black)); font-size: clamp(2.5rem, 6vw, 3.75rem); margin: 0.5rem 0 1rem; }
-	.hero > p:last-child { color: rgb(var(--gray-dark)); font-size: 1.1rem; line-height: 1.7; margin: 0 auto; max-width: 720px; }
+	.hero > .description { color: rgb(var(--gray-dark)); font-size: 1.1rem; line-height: 1.7; margin: 0 auto; max-width: 720px; }
 	.topics { background: var(--soft); margin: 2rem 0 3rem; padding: 1.5rem 2rem; text-align: center; }
 	h2 { color: rgb(var(--black)); font-size: 1.75rem; margin: 0 0 1.25rem; }
 	.topics ul { display: flex; flex-wrap: wrap; gap: 0.75rem; justify-content: center; list-style: none; margin: 0; padding: 0; }
