@@ -40,6 +40,10 @@ The `src/content/` directory contains "collections" of related Markdown and MDX 
 
 Any static assets, like images, can be placed in the `public/` directory.
 
+## Sitemap
+
+The sitemap is generated automatically during `npm run build` using the `site` URL in `astro.config.mjs`. After deployment, its index is available at `https://cartooncampus.ca/sitemap-index.xml`.
+
 ## 🧞 Commands
 
 All commands are run from the root of the project, from a terminal:
